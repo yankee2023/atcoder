@@ -32,3 +32,6 @@
 *.app
 
 main
+
+# 一時的な作業ファイル
+/scratch.cpp
